@@ -23,7 +23,7 @@
   <h2>Presensi PPNPN</h2>
   <p>KPPN Klaten</p>
 
-  <label>Nama Satpam:</label>
+  <label>Nama PPNPN:</label>
   <select id="nama">
     <option value="">-- Pilih Nama --</option>
     <option value="Anita Yulianti">Anita Yulianti</option>
